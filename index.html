@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Professional portfolio of Neerati Raj Kamal, Full Stack Java Developer showcasing skills and projects." />
+    <meta name="author" content="Neerati Raj Kamal" />
+    <title>Neerati Raj Kamal - Portfolio</title>
+
+    <!-- CSS Stylesheets -->
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+
+</head>
+
+<body>
+
+    <!-- HEADER with NAVIGATION -->
+    <header role="banner">
+        <nav class="navbar" aria-label="Main Navigation">
+            <a href="#home" class="logo" title="Neerati Raj Kamal">NRK</a>
+
+            <ul class="nav-links" id="navLinks" role="menubar">
+                <li role="none"><a href="#home" role="menuitem">Home</a></li>
+                <li role="none"><a href="#about" role="menuitem">About</a></li>
+                <li role="none"><a href="#skills" role="menuitem">Skills</a></li>
+                <li role="none"><a href="#tools" role="menuitem">Tools</a></li>
+                <li role="none"><a href="#projects" role="menuitem">Projects</a></li>
+                <li role="none"><a href="#contact" role="menuitem">Contact</a></li>
+            </ul>
+
+            <button class="burger" id="burgerMenu" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero" aria-label="Hero section">
+        <article class="hero-content glass-card">
+            <h1>Hello, I'm <span class="highlight">Neerati Raj Kamal</span></h1>
+            <p class="hero-subtitle">Aspiring Full Stack Java Developer</p>
+            <a href="#projects" class="btn-primary" title="Scroll to projects section">View My Work</a>
+        </article>
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about" aria-label="About Me">
+        <article class="glass-card about-box">
+            <h2>About Me</h2>
+            <p>
+                I am a passionate web developer focused on building clean, user-friendly,
+                accessible and responsive websites. I enjoy solving real-world problems 
+                through modern technologies and best coding practices.
+            </p>
+
+            <dl class="about-details">
+                <dt>Email:</dt>
+                <dd><a href="mailto:neeratirajkamal0505@gmail.com">neeratirajkamal0505@gmail.com</a></dd>
+                <dt>Phone:</dt>
+                <dd><a href="tel:+916303551518">6303551518</a></dd>
+                <dt>Location:</dt>
+                <dd>Hyderabad, India</dd>
+            </dl>
+        </article>
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" aria-label="Technical Skills">
+        <h2 class="section-title">Skills</h2>
+
+        <ul class="skills-grid glass-card" role="list">
+            <li class="skill" role="listitem">HTML5</li>
+            <li class="skill" role="listitem">CSS3</li>
+            <li class="skill" role="listitem">JavaScript</li>
+            <li class="skill" role="listitem">Java</li>
+            <li class="skill" role="listitem">Git & GitHub</li>
+            <li class="skill" role="listitem">Responsive Design</li>
+        </ul>
+    </section>
+
+
+    <!-- TOOLS & BUILD SECTION -->
+    <section id="tools" aria-label="Tools and Build Technologies">
+        <h2 class="section-title">Tools & Build</h2>
+
+        <ul class="tools-grid glass-card" role="list">
+            <li class="tool" role="listitem">
+                <span class="tool-icon">⚙️</span>
+                <span class="tool-name">Webpack</span>
+            </li>
+            <li class="tool" role="listitem">
+                <span class="tool-icon">📦</span>
+                <span class="tool-name">NPM</span>
+            </li>
+            <li class="tool" role="listitem">
+                <span class="tool-icon">🔨</span>
+                <span class="tool-name">Maven</span>
+            </li>
+            <li class="tool" role="listitem">
+                <span class="tool-icon">🐘</span>
+                <span class="tool-name">Gradle</span>
+            </li>
+            <li class="tool" role="listitem">
+                <span class="tool-icon">📋</span>
+                <span class="tool-name">Git</span>
+            </li>
+            <li class="tool" role="listitem">
+                <span class="tool-icon">🧪</span>
+                <span class="tool-name">JUnit</span>
+            </li>
+        </ul>
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" aria-label="Portfolio Projects">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="project-grid" role="list">
+            <article class="project-card glass-card" role="listitem">
+                <figure class="project-figure">
+                    <img src="Images/project.png" alt="To-Do List app screenshot showing the app interface" class="project-image" />
+                    <figcaption class="project-content">
+                        <h3>Personal To-Do List App</h3>
+                        <p>A simple and interactive To-Do List application built using HTML, CSS, and JavaScript. Tasks are stored in LocalStorage to ensure data persistence even after refreshing the page.</p>
+                    </figcaption>
+                </figure>
+            </article>
+        </div>
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" aria-label="Contact Form">
+        <h2 class="section-title">Contact Me</h2>
+
+        <form id="contactForm" class="glass-card contact-form" novalidate>
+            <fieldset>
+                <legend>Send me a message</legend>
+                
+                <div class="form-group">
+                    <label for="name">Name <span aria-label="required">*</span></label>
+                    <input 
+                        type="text" 
+                        id="name" 
+                        name="name"
+                        placeholder="Your Name" 
+                        aria-label="Your full name" 
+                        required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email <span aria-label="required">*</span></label>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email"
+                        placeholder="Your Email" 
+                        aria-label="Your email address" 
+                        required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message <span aria-label="required">*</span></label>
+                    <textarea 
+                        id="message" 
+                        name="message"
+                        placeholder="Your Message" 
+                        aria-label="Your message" 
+                        rows="5"
+                        required></textarea>
+                </div>
+                
+                <button type="submit" class="btn-primary">Send Message</button>
+            </fieldset>
+            
+            <div id="formMsg" role="alert" aria-live="polite"></div>
+        </form>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer role="contentinfo">
+        <p><small>© 2025 Neerati Raj Kamal — All Rights Reserved</small></p>
+    </footer>
+
+
+    <!-- JavaScript Files -->
+    <script src="js/navigation.js" defer></script>
+    <script src="js/form.js" defer></script>
+    <script src="js/upload.js" defer></script>
+
+</body>
+</html>

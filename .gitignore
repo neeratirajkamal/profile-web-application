@@ -1,0 +1,86 @@
+# =========================
+# Operating System Files
+# =========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/settings.json
+.idea/
+
+# =========================
+# IDE & Editor Files
+# =========================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+*.log
+
+# =========================
+# Node Modules (if using npm/Node.js in future)
+# =========================
+node_modules/
+package-lock.json
+yarn.lock
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.local
+.env.*.local
+
+# =========================
+# Build & Dist Files (if using bundlers)
+# =========================
+dist/
+build/
+*.min.js
+*.min.css
+
+# =========================
+# Dependencies & Package Managers
+# =========================
+npm-debug.log*
+yarn-error.log*
+.pnp
+.pnp.js
+
+# =========================
+# Temporary Files
+# =========================
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# =========================
+# OS-Specific
+# =========================
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+desktop.ini
+
+# =========================
+# Testing & Coverage
+# =========================
+coverage/
+.coverage
+*.lcov
+
+# =========================
+# Local Server & Development
+# =========================
+.server/
+.localhost/
+
+# =========================
+# Compiled Files (if any)
+# =========================
+*.o
+*.out
+*.pyc
